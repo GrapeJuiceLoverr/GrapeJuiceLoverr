@@ -16,4 +16,4 @@ Here are some ideas to get you started:
 -->
 ![imagine alt](https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/04d4c20677318bbf9a85b46fdea91b7909434993/WhatsApp%20Image%202026-12-13%20at%2017.02.35.jpeg)
 This profile is still 'under construction' mueheheheh, is my first time here<3
-https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/4475d1091936e8a59380429bec8ee23639808ec4/glitter-17qfuv8av6x.gif
+![gif alt](https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/4475d1091936e8a59380429bec8ee23639808ec4/glitter-17qfuv8av6x.gif)
