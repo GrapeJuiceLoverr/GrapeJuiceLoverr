@@ -1,4 +1,4 @@
 
 <!--
-**GrapeJuiceLoverr/GrapeJuiceLoverr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**GrapeJuiceLoverr/GrapeJuiceLoverr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.**
 
