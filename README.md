@@ -15,3 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ![imagine alt](https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/04d4c20677318bbf9a85b46fdea91b7909434993/WhatsApp%20Image%202026-12-13%20at%2017.02.35.jpeg)
+This profile is still 'under construction' mueheheheh, is my first time here<3
