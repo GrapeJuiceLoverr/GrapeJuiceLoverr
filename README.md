@@ -24,6 +24,6 @@ Here are some ideas to get you started:
 
  ⤿Any pronouns/neopronouns>ᵥ_ᵥ<
 
-''𝐃𝐚𝐜𝐚𝐚 𝐚𝐢 𝐡𝐚𝐳 𝐢̂𝐭𝐢 𝐚𝐫𝐮𝐧𝐜 𝐮𝐧 𝐭𝐫𝐚𝐧𝐝𝐚𝐟𝐢𝐫,𝐡𝐚𝐢 𝐟𝐚 𝐝𝐢𝐧 𝐩𝐫𝐨𝐟𝐢𝐥, 𝐜𝐨𝐥𝐭𝐢𝐢 𝐝𝐞 𝐯𝐚𝐦𝐩𝐢𝐫''🫀🌹ˎˊ˗
+''𝐃𝐚𝐜𝐚𝐚 𝐚𝐢 𝐡𝐚𝐳 𝐢𝐭𝐢 𝐚𝐫𝐮𝐧𝐜 𝐮𝐧 𝐭𝐫𝐚𝐧𝐝𝐚𝐟𝐢𝐫,𝐡𝐚𝐢 𝐟𝐚 𝐝𝐢𝐧 𝐩𝐫𝐨𝐟𝐢𝐥, 𝐜𝐨𝐥𝐭𝐢𝐢 𝐝𝐞 𝐯𝐚𝐦𝐩𝐢𝐫''🫀🌹ˎˊ˗
 
 ![imagine alt](https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/89187a7d13bc57950b833f6ebcdb24143dd48a3e/WhatsApp%20Image%202026-12-17%20at%2020.36.38.jpeg)
