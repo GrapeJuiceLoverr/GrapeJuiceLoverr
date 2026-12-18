@@ -22,11 +22,11 @@ Here are some ideas to get you started:
 
  ⤿I'm a joyfuller and cherisher version of VC 🦇༉‧₊
 
- ⤿Any pronouns/neopronouns      <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/00aff50d1b11298b817992dc4c31ad440650237e/WhatsApp%20Image%202026-12-18%20at%2018.06.06.jpeg" width="200"/>
-
+ ⤿Any pronouns/neopronouns
+ 
  ⤿I may be a vampire but i lob to eep an the warmth of sun's glaze❤️‍🩹🌞
 
 ''𝐃𝐚𝐜𝐚𝐚 𝐚𝐢 𝐡𝐚𝐳 𝐢𝐭𝐢 𝐚𝐫𝐮𝐧𝐜 𝐮𝐧 𝐭𝐫𝐚𝐧𝐝𝐚𝐟𝐢𝐫,𝐡𝐚𝐢 𝐟𝐚 𝐝𝐢𝐧 𝐩𝐫𝐨𝐟𝐢𝐥, 𝐜𝐨𝐥𝐭𝐢𝐢 𝐝𝐞 𝐯𝐚𝐦𝐩𝐢𝐫''🫀🌹ˎˊ˗~
-
+<img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/00aff50d1b11298b817992dc4c31ad440650237e/WhatsApp%20Image%202026-12-18%20at%2018.06.06.jpeg" width="200"/>
 
 ![imagine alt](https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/89187a7d13bc57950b833f6ebcdb24143dd48a3e/WhatsApp%20Image%202026-12-17%20at%2020.36.38.jpeg)
