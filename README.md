@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/3b2ed5aa81ab5abc4e0e86703b5683fa2ffeab71/WhatsApp%20Image%202026-12-17%20at%2020.04.58.jpeg" width="160"/> <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/59c61df9fc62ce3e1c62f2994026d84921671835/glitter-0vkcmzy053o.gif" width="160"/> <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/4475d1091936e8a59380429bec8ee23639808ec4/glitter-17qfuv8av6x.gif" width="160"/> <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/f6d8cf080b5f61e46ada700aef72a70eac4af556/glitter-0hf5auzvm8w.gif" width="160"/> <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/3b2ed5aa81ab5abc4e0e86703b5683fa2ffeab71/WhatsApp%20Image%202026-12-17%20at%2020.04.58.jpeg" width="160"/>
 
-''𝐖𝐡𝐲 𝐬𝐨 𝐬𝐞𝐫𝐢𝐨𝐮𝐬? 𝐋𝐞𝐦𝐦𝐞 𝐩𝐨𝐮𝐫 𝐲𝐨𝐮 𝐬𝐨𝐦𝐞 𝐣𝐮𝐢𝐜𝐞~`' 🍷 <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/e574ab22bedf7b06f4764b8ed587351cb94c32ad/WhatsApp%20Video%202026-12-17%20at%2020.45.16.mp4" width="200"/>
+''𝐖𝐡𝐲 𝐬𝐨 𝐬𝐞𝐫𝐢𝐨𝐮𝐬? 𝐋𝐞𝐦𝐦𝐞 𝐩𝐨𝐮𝐫 𝐲𝐨𝐮 𝐬𝐨𝐦𝐞 𝐣𝐮𝐢𝐜𝐞~`' 🍷 <img src="https://github.com/GrapeJuiceLoverr/GrapeJuiceLoverr/blob/e574ab22bedf7b06f4764b8ed587351cb94c32ad/WhatsApp%20Video%202026-12-17%20at%2020.45.16.mp4"/>
 
  ⤿I'm a joyfuller and cherisher version of VC 🦇༉‧₊
 
